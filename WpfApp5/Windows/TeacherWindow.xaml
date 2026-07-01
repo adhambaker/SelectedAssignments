@@ -1,0 +1,27 @@
+﻿<Window x:Class="WpfApp5.Windows.TeacherWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp5.Windows"
+        mc:Ignorable="d"
+        Title="TeacherWindow" Height="650" Width="800">
+    <Grid Margin="0,0,0,8">
+        <DataGrid x:Name="DgStudents" IsReadOnly="True" Margin="373,0,0,0" SelectionChanged="DgStudents_SelectionChanged" AutoGeneratingColumn="DgStudents_AutoGeneratingColumn"/>
+        <Label Content="Student Name" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Height="38" Width="159" FontSize="20"/>
+        <TextBox x:Name="StudentNameTxt" HorizontalAlignment="Left" Margin="10,53,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="209" Height="27" FontSize="16"/>
+        <Label Content="Student age" HorizontalAlignment="Left" Margin="10,85,0,0" VerticalAlignment="Top" Height="43" Width="159" FontSize="20"/>
+        <TextBox x:Name="StudentAgeTxt" HorizontalAlignment="Left" Margin="10,128,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="209" Height="27" FontSize="16"/>
+        <Label Content="UserName" HorizontalAlignment="Left" Margin="10,160,0,0" VerticalAlignment="Top" Height="43" Width="159" FontSize="20"/>
+        <TextBox x:Name="PasswordTxt" HorizontalAlignment="Left" Margin="10,281,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="209" Height="32"/>
+        <Label Content="Password" HorizontalAlignment="Left" Margin="10,238,0,0" VerticalAlignment="Top" Height="43" Width="159" FontSize="20"/>
+        <TextBox x:Name="UserNameTxt" HorizontalAlignment="Left" Margin="10,208,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="209" Height="25"/>
+        <Button x:Name="AddStudentBtn" Content="Add" HorizontalAlignment="Left" Margin="10,338,0,0" VerticalAlignment="Top" Height="35" Width="79" Click="AddStudentBtn_Click"/>
+        <Button x:Name="UpdateStudentBtn" Content="Update" HorizontalAlignment="Left" Margin="114,338,0,0" VerticalAlignment="Top" Height="35" Width="80" Click="UpdateStudentBtn_Click"/>
+        <Button x:Name="DeleteBtn" Content="Delete" HorizontalAlignment="Left" Margin="238,338,0,0" VerticalAlignment="Top" Height="35" Width="79" Click="DeleteBtn_Click"/>
+        <Button x:Name="showSelectedAssignmetBtn" Content="Show Selected Assignment" HorizontalAlignment="Left" Margin="70,406,0,0" VerticalAlignment="Top" Height="31" Width="208" FontSize="16" Click="showSelectedAssignmetBtn_Click"/>
+        <Button x:Name="showAllAssignmentBtn" Content="Show All Assignments" HorizontalAlignment="Left" Margin="70,455,0,0" VerticalAlignment="Top" Height="34" Width="208" FontSize="16" Click="showAllAssignmentBtn_Click"/>
+        <Button x:Name="logOutBtn" Content="LogOut" HorizontalAlignment="Left" Margin="129,509,0,0" VerticalAlignment="Top" Width="90" Height="26" FontSize="16" Click="logOutBtn_Click"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,20 @@
+﻿<Window x:Class="WpfApp5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp5"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="550" Width="800">
+    <Grid>
+
+        <TextBlock TextWrapping="Wrap" Text="UserName" Margin="23,26,619,385" FontSize="20" Foreground="Black"/>
+        <TextBox x:Name="UserNameTxt" HorizontalAlignment="Left" Margin="23,58,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="265" Height="39"/>
+        <TextBlock TextWrapping="Wrap" Text="Password" Margin="23,131,619,280" FontSize="20" Foreground="Black"/>
+        <PasswordBox x:Name="PasswordTxt" HorizontalAlignment="Left" Margin="23,170,0,0" VerticalAlignment="Top" Width="265" Height="47"/>
+        <Button Content="Login As Student" HorizontalAlignment="Left" Margin="40,277,0,0" VerticalAlignment="Top" Width="116" Height="34" Click="Button_Click_1"/>
+        <Button Content="Login As Teacher" HorizontalAlignment="Left" Margin="203,277,0,0" VerticalAlignment="Top" Width="117" Height="34" Click="Button_Click"/>
+
+
+    </Grid>
+</Window>
