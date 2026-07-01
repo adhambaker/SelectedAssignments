@@ -79,5 +79,19 @@ namespace WpfApp5.Windows
             LoadSelectedAssignments();
 
         }
+
+        private void DeleteAssignmentBtn_Click(object sender, RoutedEventArgs e)
+        {
+            if (SelectedAssign == null) {
+                MessageBox.Show("select the assignment first");
+                return;
+            }
+
+            db.Assignments.Remove(SelectedAssign);
+            db.SaveChanges();
+            SelectedAssign = null;
+            DgSelectedAssignments.SelectedItem = null;
+            LoadSelectedAssignments();
+        }
     }
 }

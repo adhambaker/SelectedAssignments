@@ -11,6 +11,6 @@
         <DataGrid x:Name="DgSelectedAssignments" IsReadOnly="True" Margin="0,40,0,71" SelectionChanged="DgSelectedAssignments_SelectionChanged" AutoGeneratingColumn="DgSelectedAssignments_AutoGeneratingColumn"/>
         <Button x:Name="AddAssignmentBtn" Content="Add" HorizontalAlignment="Left" Margin="10,382,0,0" VerticalAlignment="Top" Height="42" Width="124" Click="AddAssignmentBtn_Click"/>
         <Button x:Name="UpdateAssignmentBtn" Content="Update" HorizontalAlignment="Left" Margin="180,382,0,0" VerticalAlignment="Top" Height="42" Width="126" FontSize="16" Click="UpdateAssignmentBtn_Click"/>
-        <Button x:Name="DeleteAssignmentBtn" Content="Delete" HorizontalAlignment="Left" Margin="366,382,0,0" VerticalAlignment="Top" Height="40" Width="117" FontSize="16"/>
+        <Button x:Name="DeleteAssignmentBtn" Content="Delete" HorizontalAlignment="Left" Margin="366,382,0,0" VerticalAlignment="Top" Height="40" Width="117" FontSize="16" Click="DeleteAssignmentBtn_Click"/>
     </Grid>
 </Window>

@@ -11,17 +11,31 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using WpfApp5.Data;
 
 namespace WpfApp5.Windows
 {
-    /// <summary>
-    /// Interaction logic for AllAssignments.xaml
-    /// </summary>
+    
     public partial class AllAssignments : Window
     {
+        App_DbContext db=new App_DbContext();
         public AllAssignments()
         {
             InitializeComponent();
+            loadData();
+        }
+
+        private void loadData()
+        {
+            DgAllAssignments.ItemsSource = db.Assignments.ToList();
+        }
+
+        private void DgAllAssignments_AutoGeneratingColumn(object sender, DataGridAutoGeneratingColumnEventArgs e)
+        {
+            if (e.PropertyName == "Student")
+            {
+                e.Cancel = true;
+            }
         }
     }
 }
