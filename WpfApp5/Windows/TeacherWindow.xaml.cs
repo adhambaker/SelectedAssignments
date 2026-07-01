@@ -127,14 +127,6 @@ namespace WpfApp5.Windows
                 return;
             }
 
-            var user = db.Students.Any(x => x.UserName == username);
-
-            if (user)
-            {
-                MessageBox.Show("username already exist");
-                return;
-            }
-
 
             SelectedStudent.StudentName = name;
             SelectedStudent.StudentAge = int.TryParse(age, out int a) ? a : 0;

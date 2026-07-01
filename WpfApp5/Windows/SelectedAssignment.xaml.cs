@@ -64,5 +64,20 @@ namespace WpfApp5.Windows
             teacherAddUpdateAssignment.ShowDialog();
             LoadSelectedAssignments();
         }
+
+        private void UpdateAssignmentBtn_Click(object sender, RoutedEventArgs e)
+        {
+            if (SelectedAssign==null)
+            {
+                MessageBox.Show("select the assignment first");
+                return;
+            }
+
+            TeacherAddUpdateAssignment teacherAddUpdateAssignment = new TeacherAddUpdateAssignment(studentId,SelectedAssign.AssignmentId);
+            teacherAddUpdateAssignment.Owner = this;
+            teacherAddUpdateAssignment.ShowDialog();
+            LoadSelectedAssignments();
+
+        }
     }
 }
